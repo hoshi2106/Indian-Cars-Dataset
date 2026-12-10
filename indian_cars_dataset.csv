@@ -1,0 +1,88 @@
+name,manufacturer,fuel_type,cylinders,displacement,horsepower,weight,acceleration,km_per_litre
+Maruti Suzuki Alto K10,Maruti Suzuki,Petrol,3,61.0,66.0,1620.0,14.5,24.39
+Maruti Suzuki S-Presso,Maruti Suzuki,Petrol,3,61.0,66.0,1680.0,14.8,24.76
+Maruti Suzuki Celerio,Maruti Suzuki,Petrol,3,61.0,66.0,1790.0,15.0,25.24
+Maruti Suzuki WagonR 1.0,Maruti Suzuki,Petrol,3,61.0,66.0,1840.0,15.2,24.35
+Maruti Suzuki WagonR 1.2,Maruti Suzuki,Petrol,4,73.0,89.0,1895.0,12.8,23.56
+Maruti Suzuki Ignis,Maruti Suzuki,Petrol,4,73.0,82.0,1910.0,13.0,20.89
+Maruti Suzuki Swift,Maruti Suzuki,Petrol,3,73.0,80.0,2028.0,12.5,24.8
+Maruti Suzuki Baleno,Maruti Suzuki,Petrol,4,73.0,89.0,2094.0,12.2,22.35
+Maruti Suzuki Dzire,Maruti Suzuki,Petrol,3,73.0,80.0,2080.0,12.6,24.79
+Maruti Suzuki Fronx 1.2,Maruti Suzuki,Petrol,4,73.0,89.0,2140.0,12.4,21.79
+Maruti Suzuki Fronx Turbo,Maruti Suzuki,Petrol,3,61.0,99.0,2240.0,11.6,21.5
+Maruti Suzuki Brezza,Maruti Suzuki,Petrol,4,89.0,102.0,2513.0,12.3,19.89
+Maruti Suzuki Ciaz,Maruti Suzuki,Petrol,4,89.0,103.0,2348.0,12.0,20.65
+Maruti Suzuki Ertiga,Maruti Suzuki,Petrol,4,89.0,102.0,2560.0,13.5,20.51
+Maruti Suzuki XL6,Maruti Suzuki,Petrol,4,89.0,102.0,2645.0,13.7,20.97
+Maruti Suzuki Grand Vitara,Maruti Suzuki,Petrol,4,89.0,102.0,2680.0,12.8,21.11
+Maruti Suzuki Jimny,Maruti Suzuki,Petrol,4,89.0,103.0,2667.0,13.2,16.94
+Maruti Suzuki Invicto,Maruti Suzuki,Petrol,4,121.0,184.0,3680.0,10.5,23.24
+Hyundai Grand i10 Nios,Hyundai,Petrol,4,73.0,82.0,2060.0,13.1,20.7
+Hyundai Aura,Hyundai,Petrol,4,73.0,82.0,2110.0,13.3,20.5
+Hyundai i20,Hyundai,Petrol,4,73.0,82.0,2290.0,12.9,20.35
+Hyundai i20 N Line,Hyundai,Petrol,3,61.0,118.0,2350.0,11.5,20.0
+Hyundai Exter,Hyundai,Petrol,4,73.0,82.0,2120.0,13.4,19.4
+Hyundai Venue 1.2,Hyundai,Petrol,4,73.0,82.0,2425.0,13.6,17.52
+Hyundai Venue 1.0 Turbo,Hyundai,Petrol,3,61.0,118.0,2520.0,11.7,18.31
+Hyundai Venue Diesel,Hyundai,Diesel,4,91.0,114.0,2690.0,11.9,23.4
+Hyundai Verna 1.5,Hyundai,Petrol,4,91.0,113.0,2610.0,11.8,18.6
+Hyundai Verna Turbo,Hyundai,Petrol,4,91.0,158.0,2710.0,11.5,20.0
+Hyundai Creta 1.5 Petrol,Hyundai,Petrol,4,91.0,113.0,2790.0,12.1,17.4
+Hyundai Creta 1.5 Diesel,Hyundai,Diesel,4,91.0,114.0,2975.0,11.8,21.8
+Hyundai Alcazar Petrol,Hyundai,Petrol,4,91.0,158.0,3260.0,10.6,17.5
+Hyundai Alcazar Diesel,Hyundai,Diesel,4,91.0,114.0,3395.0,11.8,20.4
+Hyundai Tucson Diesel,Hyundai,Diesel,4,122.0,184.0,3660.0,9.8,18.0
+Tata Tiago,Tata,Petrol,3,73.0,85.0,2090.0,13.5,19.01
+Tata Tigor,Tata,Petrol,3,73.0,85.0,2180.0,13.8,19.28
+Tata Punch,Tata,Petrol,3,73.0,87.0,2248.0,13.9,20.09
+Tata Altroz Petrol,Tata,Petrol,3,73.0,87.0,2280.0,13.4,19.33
+Tata Altroz Diesel,Tata,Diesel,4,91.0,89.0,2535.0,12.8,23.64
+Tata Nexon Petrol,Tata,Petrol,3,73.0,118.0,2690.0,11.8,17.44
+Tata Nexon Diesel,Tata,Diesel,4,91.0,113.0,2877.0,11.9,23.23
+Tata Curvv Petrol,Tata,Petrol,3,73.0,118.0,2820.0,11.7,18.0
+Tata Curvv Diesel,Tata,Diesel,4,91.0,116.0,2990.0,11.8,22.4
+Tata Harrier,Tata,Diesel,4,120.0,168.0,3692.0,10.2,16.8
+Tata Safari,Tata,Diesel,4,120.0,168.0,4012.0,10.6,16.3
+Mahindra XUV 3XO Petrol,Mahindra,Petrol,3,73.0,110.0,2750.0,11.9,18.89
+Mahindra XUV 3XO Diesel,Mahindra,Diesel,4,91.0,115.0,2910.0,11.6,20.6
+Mahindra Bolero,Mahindra,Diesel,3,91.0,75.0,3560.0,16.5,16.0
+Mahindra Bolero Neo,Mahindra,Diesel,3,91.0,100.0,3527.0,14.2,17.29
+Mahindra Thar Petrol,Mahindra,Petrol,4,122.0,150.0,3770.0,10.5,13.0
+Mahindra Thar Diesel,Mahindra,Diesel,4,133.0,130.0,3924.0,11.4,15.2
+Mahindra Scorpio Classic,Mahindra,Diesel,4,133.0,130.0,4120.0,12.1,15.0
+Mahindra Scorpio-N Petrol,Mahindra,Petrol,4,122.0,200.0,4180.0,9.6,12.1
+Mahindra Scorpio-N Diesel,Mahindra,Diesel,4,133.0,172.0,4340.0,10.1,15.4
+Mahindra XUV700 Petrol,Mahindra,Petrol,4,122.0,197.0,4050.0,9.4,13.0
+Mahindra XUV700 Diesel,Mahindra,Diesel,4,133.0,182.0,4250.0,9.9,16.57
+Kia Sonet 1.2 Petrol,Kia,Petrol,4,73.0,82.0,2450.0,13.5,18.4
+Kia Sonet 1.0 Turbo,Kia,Petrol,3,61.0,118.0,2550.0,11.6,18.2
+Kia Sonet Diesel,Kia,Diesel,4,91.0,114.0,2720.0,11.7,24.1
+Kia Seltos 1.5 Petrol,Kia,Petrol,4,91.0,113.0,2810.0,12.0,17.7
+Kia Seltos 1.5 Diesel,Kia,Diesel,4,91.0,114.0,2990.0,11.6,20.7
+Kia Carens Petrol,Kia,Petrol,4,91.0,113.0,3240.0,12.5,16.5
+Kia Carens Diesel,Kia,Diesel,4,91.0,114.0,3390.0,11.9,21.0
+Toyota Glanza,Toyota,Petrol,4,73.0,89.0,2094.0,12.2,22.35
+Toyota Urban Cruiser Taisor,Toyota,Petrol,4,73.0,89.0,2150.0,12.4,21.79
+Toyota Rumion,Toyota,Petrol,4,89.0,102.0,2580.0,13.5,20.51
+Toyota Urban Cruiser Hyryder,Toyota,Petrol,4,89.0,102.0,2710.0,12.7,21.11
+Toyota Innova Crysta,Toyota,Diesel,4,146.0,148.0,4120.0,12.2,14.0
+Toyota Innova Hycross,Toyota,Petrol,4,121.0,184.0,3690.0,10.4,23.24
+Toyota Fortuner Petrol,Toyota,Petrol,4,164.0,164.0,4450.0,11.8,10.3
+Toyota Fortuner Diesel,Toyota,Diesel,4,168.0,201.0,4740.0,10.0,14.4
+Honda Amaze,Honda,Petrol,4,73.0,89.0,2070.0,12.7,18.6
+Honda City,Honda,Petrol,4,91.0,119.0,2470.0,11.6,18.4
+Honda Elevate,Honda,Petrol,4,91.0,119.0,2660.0,12.0,16.92
+Volkswagen Virtus,Volkswagen,Petrol,3,61.0,114.0,2620.0,11.5,19.4
+Volkswagen Taigun,Volkswagen,Petrol,3,61.0,114.0,2730.0,11.6,19.2
+Skoda Slavia,Skoda,Petrol,3,61.0,114.0,2610.0,11.5,19.47
+Skoda Kushaq,Skoda,Petrol,3,61.0,114.0,2725.0,11.6,19.2
+Skoda Kodiaq,Skoda,Petrol,4,121.0,188.0,3890.0,8.8,13.32
+MG Astor,MG,Petrol,4,91.0,108.0,2840.0,12.6,15.43
+MG Hector Petrol,MG,Petrol,4,89.0,141.0,3450.0,11.4,13.79
+MG Hector Diesel,MG,Diesel,4,120.0,168.0,3680.0,10.5,15.58
+Renault Kwid,Renault,Petrol,3,61.0,67.0,1650.0,14.9,22.3
+Renault Triber,Renault,Petrol,3,61.0,71.0,2110.0,15.1,20.0
+Renault Kiger,Renault,Petrol,3,61.0,71.0,2250.0,14.3,19.17
+Nissan Magnite,Nissan,Petrol,3,61.0,71.0,2230.0,14.2,19.35
+Citroen C3,Citroen,Petrol,3,73.0,81.0,2140.0,13.5,19.3
+Jeep Compass Diesel,Jeep,Diesel,4,120.0,168.0,3640.0,10.1,17.1
